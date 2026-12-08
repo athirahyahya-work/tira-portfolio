@@ -102,27 +102,68 @@ export const projects = [
 export const experience = [
   {
     role: 'Team Lead, Web Solution Engineering (AI)',
-    company: 'TimeTec',
-    period: 'Add employment dates',
+    company: 'TimeTec Community Sdn. Bhd.',
+    period: 'May 2020 – Present',
     details: [
-      'Translate business requirements into technical designs and implementation tasks.',
-      'Coordinate development activities and review implementations.',
-      'Support application development, integration and technical problem-solving.',
+      'Lead the design and development of Laravel backend services, REST APIs and OpenAPI/Swagger documentation.',
+      'Translate business requirements into database schemas and system designs aligned with product and performance goals.',
+      'Use AI-assisted tools including GitHub Copilot, Claude and ChatGPT to support development and coding consistency.',
     ],
   },
   {
-    role: 'Earlier software development experience',
-    company: 'Previous organisations',
-    period: 'Career started August 2013',
+    role: 'Senior Web Developer',
+    company: 'RITES Sdn. Bhd.',
+    period: 'Apr 2018 – Apr 2020',
     details: [
-      'Built experience across web and backend application development.',
-      'Worked with APIs, relational databases, integrations and application maintenance.',
+      'Designed backend systems in PHP (Laravel) and .NET (C#), including REST APIs and MySQL schemas.',
+      'Turned stakeholder requirements into technical designs, led code reviews and mentored junior developers.',
+      'Coordinated releases and resolved production issues to support system reliability and performance.',
+    ],
+  },
+  {
+    role: 'Senior Mobile Developer (iOS)',
+    company: 'TimeTec Sdn. Bhd.',
+    period: '2017 – Apr 2018',
+    details: [
+      'Designed, developed and maintained Swift iOS applications from feature concept through App Store release.',
+      'Managed the Apple Developer account and streamlined weekly release processes.',
+      'Worked with product and QA teams to prioritise features and improve engagement and retention.',
+    ],
+  },
+  {
+    role: 'Web Developer (Junior to Senior)',
+    company: 'TimeTec Sdn. Bhd.',
+    period: '2013 – 2017',
+    details: [
+      'Built and maintained PHP web applications, adding features and adapting systems to changing business needs.',
+      'Worked with product owners to refine specifications, resolve bugs and improve maintainability through refactoring and documentation.',
+    ],
+  },
+  {
+    role: 'Software Development Intern',
+    company: 'PayGate Co.',
+    period: '2012 – 2013',
+    details: [
+      'Designed user interfaces and integrated Magento with the company payment system.',
+      'Supported requirement changes and implementation tasks with the development team.',
     ],
   },
 ]
 
 export const certifications = [
-  'PeopleCert Data Science Foundation — Passed',
-  'PeopleCert Data Science Analyst — Passed',
-  'Best Employee 2025 recognition',
+  {
+    label: 'Data Science Foundation — PeopleCert (2026)',
+    href: 'https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNJ92Iew7dy234UfjyKprLmx',
+  },
+  {
+    label: 'Data Science Analyst — PeopleCert (2026)',
+    href: 'https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNJ92Iew7dy234UfjyKprLmx',
+  },
+  { label: 'Accelerate App Development by Using GitHub Copilot (2026)' },
+  { label: 'Python Programming Fundamentals — MASET (2026)' },
+  { label: 'Microsoft Power BI: Data Visualization and Analytics — MASET (2026)' },
+  { label: 'Programming in C# — I-World Technology (2018)' },
+  { label: 'Cloud Security and Data Privacy — mfQ Asia (2017)' },
+  { label: 'ISO 27001 ISMS Awareness Training — mfQ Asia (2017)' },
+  { label: 'Best Employee Award — TimeTec Community Sdn. Bhd. (2025)' },
 ]
